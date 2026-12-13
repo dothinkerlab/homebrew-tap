@@ -1,6 +1,6 @@
 cask "agentmeter" do
-  version "2.4.0"
-  sha256 "9a618096baa761a64bf2f68475f45b25d65093e3d8bf9cb3945a9eeba54d2dc5"
+  version "2.5.0"
+  sha256 "71dae19865e815ed06ca0f8bc3d274266083a1a2977beea04662050cbfeeca15"
 
   url "https://github.com/dothinkerlab/AgentMeter/releases/download/v#{version}/AgentMeter.dmg"
   name "AgentMeter"
